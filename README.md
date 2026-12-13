@@ -78,9 +78,15 @@ Non-Commercial License; where the two licenses differ, the more restrictive term
 
 ## Citation
 
-If you use this code, please cite the EARL-BO journal article (M. Cheon, J. H. Lee, D.-Y. Koh, C. Tsay, "A Reinforcement
-Learning-Based Multi-Step Lookahead Framework for Sequential, Synchronous, and Asynchronous Batch Bayesian Optimization";
-bibliographic entry to be added on publication).
+If you use this code, please cite the ICML 2025 paper:
+
+M. Cheon, J. H. Lee, D.-Y. Koh, C. Tsay, "EARL-BO: Reinforcement Learning for Multi-Step Lookahead, High-Dimensional
+Bayesian Optimization", in Proceedings of the 42nd International Conference on Machine Learning, PMLR 267,
+pp. 10182–10198, 2025. https://proceedings.mlr.press/v267/cheon25a.html
+
+The repository also contains the code for a journal extension of this work, "A Reinforcement Learning-Based Multi-Step
+Lookahead Framework for Sequential, Synchronous, and Asynchronous Batch Bayesian Optimization" (M. Cheon, J. H. Lee,
+D.-Y. Koh, C. Tsay), which is under review. Its bibliographic entry will be added on publication.
 
 If you use the `discrete` package, please also cite HPO-B: S. Pineda Arango, H. S. Jomaa, M. Wistuba and J. Grabocka,
 "HPO-B: A Large-Scale Reproducible Benchmark for Black-Box HPO based on OpenML", arXiv:2106.06257, 2021.
